@@ -26,7 +26,7 @@ You can also find my articles on <u><a href="{{ author.googlescholar }}">my Goog
 
 <div class="publications-list" markdown="1">
 
-Gasparin M., Ramdas A. (202+). Merging uncertainty sets via majority vote. [[arXiv]](https://arxiv.org/abs/2401.09379)
+Gasparin M. (202+). Jackknife+: new insights, extensions and merging. [[arXiv]](https://arxiv.org/abs/2612.13491)
 
 </div>
 
@@ -34,9 +34,11 @@ Gasparin M., Ramdas A. (202+). Merging uncertainty sets via majority vote. [[arX
 
 <div class="publications-list" markdown="1">
 
-Gasparin M., Goeman J.J., Heller R., Solari A. (202+). Combining dependent p-values:  Methods and properties from a practical perspective, *Annual Review of Statistics and Its Application*, Accepted
+Gasparin M., Ramdas A. (202+). Merging uncertainty sets via majority vote, *Sankhya A*, accepted [[arXiv]](https://arxiv.org/abs/2401.09379)
 
-Gasparin M., Ramdas A. (2026). Conformal online model aggregation. *Uncertainty in AI (UAI)*, accepted. [[arXiv]](https://arxiv.org/abs/2403.15527)
+Gasparin M., Goeman J.J., Heller R., Solari A. (2026). Combining dependent p-values:  Methods and properties from a practical perspective, *Annual Review of Statistics and Its Application*, in press [[link]](https://doi.org/10.1146/annurev-statistics-042925-093008)
+
+Gasparin M., Ramdas A. (2026). Conformal online model aggregation. *Uncertainty in AI (UAI)*, accepted. [[arXiv]](https://arxiv.org/abs/2403.15527) [[link]](https://proceedings.mlr.press/v337/gasparin26a.html)
 
 Gasparin M., Ramdas A. (2025). Improving the statistical efficiency of cross-conformal prediction. *International Conference on Machine Learning (ICML)*, Proceedings of the 42nd International Conference on Machine Learning, PMLR 267:18848–18867. [[arXiv]](https://arxiv.org/abs/2503.01495) [[link]](https://proceedings.mlr.press/v267/)
 
